@@ -14,6 +14,7 @@ data = []
 
 stops = open("stopwords_vietnamese.txt", "r", encoding="utf8").readline().split()
 nltk.download('punkt')
+nltk.download('punkt_tab')
 nltk.download('stopwords')
 
 stop_words = set(stopwords.words('english'))
